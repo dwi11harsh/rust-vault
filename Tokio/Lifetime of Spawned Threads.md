@@ -1,0 +1,4 @@
+- The runtime may spawn threads depending on its configuration and usage.
+- The [[Runtime Configurations#Multi-Thread Scheduler|multi thread scheduler]] spawns threads to schedule tasks and for `spawn_blocking` calls.
+- While the `Runtime` is active, threads may shut down after periods of being idle.
+- Once `Runtime` is dropped, all runtime threads have usually been terminated, but in the presence of unstoppable spawned work are not guaranteed to have been terminated.

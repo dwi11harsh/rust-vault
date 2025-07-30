@@ -3,7 +3,7 @@ Unlike other Rust programs, asynchronous applications require runtime support. I
 ### 1. An **I/O event loop**
 called the <span style="color:rgb(223, 73, 103)">driver</span>, which drives I/O resources and dispatches I/O events to tasks that depend on them.
 
-### 2. A **scheduler**
+### 2. [A **scheduler**](obsidian://open?vault=Rust&file=Tokio%2FRuntime%20Configurations)
 to execute [tasks](https://docs.rs/tokio/1.47.0/tokio/task/index.html "mod tokio::task") that use these I/O resources.
 
 ### 3. A **timer**
