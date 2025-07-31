@@ -10,4 +10,6 @@ to execute [tasks](https://docs.rs/tokio/1.47.0/tokio/task/index.html "mod toki
 for scheduling work to run after a set period of time.
 
 
-Tokio’s [`Runtime`](https://docs.rs/tokio/1.47.0/tokio/runtime/struct.Runtime.html "struct tokio::runtime::Runtime") bundles all of these services as a single type, allowing them to be started, shut down, and configured together. However, often it is not required to configure a [`Runtime`](https://docs.rs/tokio/1.47.0/tokio/runtime/struct.Runtime.html "struct tokio::runtime::Runtime") manually, and a user may just use the [`tokio::main`](https://docs.rs/tokio/1.47.0/tokio/attr.main.html) attribute macro, which creates a [`Runtime`](https://docs.rs/tokio/1.47.0/tokio/runtime/struct.Runtime.html "struct tokio::runtime::Runtime") under the hood.
+Tokio’s [[Runtime Configurations|Runtime]] bundles all of these services as a single type, allowing them to be started, shut down, and configured together. However, often it is not required to configure a [[Runtime Configurations|Runtime]] manually, and a user may just use the [`tokio::main`](https://docs.rs/tokio/1.47.0/tokio/attr.main.html) attribute macro, which creates a [[Runtime Configurations|Runtime]] under the hood.
+
+_read more on Runtimes [here](https://docs.rs/tokio/latest/tokio/runtime/struct.Runtime.html)_
