@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#h/red",
+                "query": "scheduler",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -121,7 +121,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 206.5,
+    "collapsed": true
   },
   "right": {
     "id": "41d65f0e3c9454f6",
@@ -137,7 +138,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tokio/Function spawn.md",
+                "file": "Tokio/3. Spawning.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +148,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Function spawn"
+              "title": "Backlinks for 3. Spawning"
             }
           },
           {
@@ -218,15 +219,18 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "0380e8af415ae6a4",
+  "active": "5954887cb77c23c1",
   "lastOpenFiles": [
+    "Tokio/Runtime Configurations.md",
+    "Tokio/3. Spawning.md",
     "Tokio/Struct JoinHandle.md",
     "Tokio/Function spawn.md",
+    "Tokio/Struct Arc.md",
+    "Core Rust/warn!.md",
+    "Tokio/Lifetime of Spawned Threads.md",
     "().md",
-    "Tokio/Runtime Configurations.md",
     "Tokio/Tokio Runtime.md",
     "Tokio/Tokio Runtime Behaviour.md",
-    "Tokio/3. Spawning.md",
     "Tokio/Green Thread.md",
     "Tokio/2. Building Mini-Redis.md",
     "Tokio/1. Tokio Overview.md",
@@ -244,8 +248,6 @@
     "Tokio/Trait Wake.md",
     "Excalidraw",
     "Tokio/Trait Future.md",
-    "Tokio/Struct Arc.md",
-    "Tokio/Lifetime of Spawned Threads.md",
     "Tokio/RawWaker.md",
     "Core Rust",
     "public",
