@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tokio/2. Building Mini-Redis.md",
+                "file": "Tokio/3. Spawning.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. Building Mini-Redis"
+              "title": "3. Spawning"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tokio/2. Building Mini-Redis.md",
+                "file": "Tokio/3. Spawning.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 2. Building Mini-Redis"
+              "title": "Backlinks for 3. Spawning"
             }
           },
           {
@@ -177,6 +177,7 @@
   },
   "active": "1a22941d5282ec2f",
   "lastOpenFiles": [
+    "Tokio/2. Building Mini-Redis.md",
     "Tokio/3. Spawning.md",
     "Tokio/Runtime Configurations.md",
     "Tokio/Struct JoinHandle.md",
@@ -188,7 +189,6 @@
     "Tokio/Tokio Runtime.md",
     "Tokio/Tokio Runtime Behaviour.md",
     "Tokio/Green Thread.md",
-    "Tokio/2. Building Mini-Redis.md",
     "Tokio/1. Tokio Overview.md",
     "Excalidraw/Futures-History.excalidraw.md",
     "public/Screenshot 2025-07-30 at 10.35.10 PM.png",
