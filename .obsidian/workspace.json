@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tokio/3. Spawning.md",
+                "file": "2. Tokio/3. Spawning.md",
                 "mode": "source",
                 "source": false
               },
@@ -152,8 +152,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
             }
           }
         ]
@@ -175,22 +175,22 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "1a22941d5282ec2f",
+  "active": "0380e8af415ae6a4",
   "lastOpenFiles": [
-    "Tokio/2. Building Mini-Redis.md",
-    "Tokio/3. Spawning.md",
-    "Tokio/Runtime Configurations.md",
-    "Tokio/Struct JoinHandle.md",
-    "Tokio/Function spawn.md",
-    "Tokio/Struct Arc.md",
-    "Core Rust/warn!.md",
-    "Tokio/Lifetime of Spawned Threads.md",
+    "2. Tokio/2. Building Mini-Redis.md",
+    "2. Tokio/3. Spawning.md",
+    "2. Tokio/Runtime Configurations.md",
+    "2. Tokio/Struct JoinHandle.md",
+    "2. Tokio/Function spawn.md",
+    "2. Tokio/Struct Arc.md",
+    "1. Core Rust/warn!.md",
+    "2. Tokio/Lifetime of Spawned Threads.md",
     "().md",
-    "Tokio/Tokio Runtime.md",
-    "Tokio/Tokio Runtime Behaviour.md",
-    "Tokio/Green Thread.md",
-    "Tokio/1. Tokio Overview.md",
-    "Excalidraw/Futures-History.excalidraw.md",
+    "2. Tokio/Tokio Runtime.md",
+    "2. Tokio/Tokio Runtime Behaviour.md",
+    "2. Tokio/Green Thread.md",
+    "2. Tokio/1. Tokio Overview.md",
+    "2.1 Excalidraw/Futures-History.excalidraw.md",
     "public/Screenshot 2025-07-30 at 10.35.10 PM.png",
     "public/Screenshot 2025-07-30 at 10.32.51 PM.png",
     "public/Screenshot 2025-07-30 at 10.24.09 PM.png",
@@ -201,13 +201,13 @@
     "public/Screenshot 2025-07-30 at 10.15.46 PM.png",
     "public/Screenshot 2025-07-30 at 10.14.08 PM.png",
     "public/Screenshot 2025-07-30 at 10.12.04 PM.png",
-    "Tokio/Trait Wake.md",
-    "Excalidraw",
-    "Tokio/Trait Future.md",
-    "Tokio/RawWaker.md",
-    "Core Rust",
+    "2. Tokio/Trait Wake.md",
+    "2.1 Excalidraw",
+    "2. Tokio/Trait Future.md",
+    "2. Tokio/RawWaker.md",
+    "1. Core Rust",
     "public",
-    "Tokio",
+    "2. Tokio",
     "Untitled.canvas"
   ]
 }
