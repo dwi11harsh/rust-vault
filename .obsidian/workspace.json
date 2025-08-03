@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4e7d83d7e412636d",
+        "id": "acddef79db2cc2c1",
         "type": "tabs",
         "children": [
           {
-            "id": "1a22941d5282ec2f",
+            "id": "eba0596ccb0a5fe6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2. Tokio/3. Spawning.md",
+                "file": "2.1 Tokio/5. I O.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. Spawning"
+              "title": "5. I O"
             }
           }
         ]
@@ -78,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 206.5
+    "width": 206.5,
+    "collapsed": true
   },
   "right": {
     "id": "41d65f0e3c9454f6",
@@ -152,15 +153,16 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-file",
-              "title": "Plugin no longer active"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 200,
     "collapsed": true
   },
   "left-ribbon": {
@@ -175,22 +177,27 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "0380e8af415ae6a4",
+  "active": "eba0596ccb0a5fe6",
   "lastOpenFiles": [
-    "2. Tokio/2. Building Mini-Redis.md",
-    "2. Tokio/3. Spawning.md",
-    "2. Tokio/Runtime Configurations.md",
-    "2. Tokio/Struct JoinHandle.md",
-    "2. Tokio/Function spawn.md",
-    "2. Tokio/Struct Arc.md",
+    "2.1 Tokio/3. Spawning.md",
+    "2.1 Tokio/2. Building Mini-Redis.md",
+    "2.1 Tokio/1. Tokio Overview.md",
+    "2.1 Tokio/5. I O.md",
+    "2.1 Tokio/4. Shared State.md",
+    "2.1 Tokio/Runtime Configurations.md",
+    "1. Core Rust/Bytes vs Vec<u8>.md",
+    "Bytes v",
+    "2025-08-03.md",
+    "2.1 Tokio/Struct JoinHandle.md",
+    "2.1 Tokio/Function spawn.md",
+    "2.1 Tokio/Struct Arc.md",
     "1. Core Rust/warn!.md",
-    "2. Tokio/Lifetime of Spawned Threads.md",
+    "2.1 Tokio/Lifetime of Spawned Threads.md",
     "().md",
-    "2. Tokio/Tokio Runtime.md",
-    "2. Tokio/Tokio Runtime Behaviour.md",
-    "2. Tokio/Green Thread.md",
-    "2. Tokio/1. Tokio Overview.md",
-    "2.1 Excalidraw/Futures-History.excalidraw.md",
+    "2.1 Tokio/Tokio Runtime.md",
+    "2.1 Tokio/Tokio Runtime Behaviour.md",
+    "2.1 Tokio/Green Thread.md",
+    "2.0 Excalidraw/Futures-History.excalidraw.md",
     "public/Screenshot 2025-07-30 at 10.35.10 PM.png",
     "public/Screenshot 2025-07-30 at 10.32.51 PM.png",
     "public/Screenshot 2025-07-30 at 10.24.09 PM.png",
@@ -201,13 +208,13 @@
     "public/Screenshot 2025-07-30 at 10.15.46 PM.png",
     "public/Screenshot 2025-07-30 at 10.14.08 PM.png",
     "public/Screenshot 2025-07-30 at 10.12.04 PM.png",
-    "2. Tokio/Trait Wake.md",
-    "2.1 Excalidraw",
-    "2. Tokio/Trait Future.md",
-    "2. Tokio/RawWaker.md",
+    "2.1 Tokio/Trait Wake.md",
+    "2.0 Excalidraw",
+    "2.1 Tokio/Trait Future.md",
+    "2.1 Tokio/RawWaker.md",
     "1. Core Rust",
     "public",
-    "2. Tokio",
+    "2.1 Tokio",
     "Untitled.canvas"
   ]
 }
